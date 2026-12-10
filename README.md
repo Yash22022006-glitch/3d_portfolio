@@ -484,22 +484,6 @@ Make sure analytics and email services use your own accounts and credentials.
 
 ---
 
-## 🤝 Credits & Open Source
-
-This portfolio is a customized adaptation of an open-source 3D portfolio project.
-
-Original repository:
-
-https://github.com/Naresh-Khatri/3d-portfolio
-
-The original project provided the foundation for the interactive portfolio experience.
-
-The personal content, project information, technology configuration, and visual assets have been adapted to represent my own technical journey.
-
-Please refer to the original repository and its license for the applicable attribution and reuse terms.
-
----
-
 ## 📬 Connect With Me
 
 I'm interested in artificial intelligence, software engineering, emerging technologies, and building meaningful products.
