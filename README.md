@@ -1,4 +1,4 @@
-# Yashvanth S. R. - 3D Developer Portfolio
+# Yashvanth S R - 3D Developer Portfolio
 
 <div align="center">
 
