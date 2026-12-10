@@ -1,20 +1,20 @@
 <div align="center">
 
-# 🚀 3D Portfolio
+# 🚀 Yashvanth S. R. — AI Engineer & Software Developer Portfolio
 
-**A developer portfolio you can actually play with.** Press keys on a 3D keyboard, watch other visitors' cursors fly by, and chat with whoever's online.
+**An interactive 3D developer portfolio.** Press keys on a 3D keyboard, watch other visitors' cursors fly by, and chat with whoever's online.
 
-### [✨ Live Demo → nareshkhatri.dev](https://nareshkhatri.dev)
+### [✨ Live Demo →](https://github.com/Yash22022006-glitch)
 
-[![GitHub stars](https://img.shields.io/github/stars/Naresh-Khatri/3d-portfolio?style=flat&logo=github)](https://github.com/Naresh-Khatri/3d-portfolio/stargazers)
-[![Forks](https://img.shields.io/github/forks/Naresh-Khatri/3d-portfolio?style=flat&logo=github)](https://github.com/Naresh-Khatri/3d-portfolio/network/members)
+[![GitHub stars](https://img.shields.io/github/stars/Yash22022006-glitch/3d-portfolio?style=flat&logo=github)](https://github.com/Yash22022006-glitch/3d-portfolio/stargazers)
+[![Forks](https://img.shields.io/github/forks/Yash22022006-glitch/3d-portfolio?style=flat&logo=github)](https://github.com/Yash22022006-glitch/3d-portfolio/network/members)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Naresh-Khatri/3d-portfolio)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Yash22022006-glitch/3d-portfolio)
 
 <!-- swap for demo video: drag an .mp4 into the GitHub web editor, paste the user-attachments URL on its own line here -->
-![Portfolio Preview](https://github.com/Naresh-Khatri/3d-portfolio/blob/main/public/assets/projects-screenshots/portfolio/landing.png?raw=true)
+![Portfolio Preview](https://github.com/Yash22022006-glitch/3d-portfolio/blob/main/public/assets/projects-screenshots/portfolio/landing.png?raw=true)
 
 </div>
 
@@ -57,7 +57,7 @@
 1. **Clone the repository:**
 
     ```bash
-    git clone https://github.com/Naresh-Khatri/3d-portfolio.git
+    git clone https://github.com/Yash22022006-glitch/3d-portfolio.git
     cd 3d-portfolio
     ```
 
@@ -115,26 +115,40 @@ All personal info is centralized in [`src/data/config.ts`](src/data/config.ts). 
 
 ```ts
 const config = {
-  title: "Your Name | Your Title",
+  title: "Yashvanth S. R. | AI Engineer & Software Developer",
   description: {
-    long: "Your long description for SEO...",
-    short: "Your short description...",
+    long: "Yashvanth S. R., an aspiring AI Engineer and Software Developer. Building intelligent systems and practical software solutions through AI, machine learning, and creative engineering.",
+    short: "Discover the portfolio of Yashvanth S. R., an AI Engineer building intelligent systems through AI, ML, and creative engineering.",
   },
-  keywords: ["your", "keywords"],
-  author: "Your Name",
-  email: "you@example.com",
-  site: "https://yoursite.com",
+  keywords: [
+    "Yashvanth S. R.",
+    "portfolio",
+    "AI Engineer",
+    "Software Developer",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "Generative AI",
+    "Full Stack Developer",
+    "Python",
+    "React",
+    "TensorFlow",
+    "PyTorch",
+  ],
+  author: "Yashvanth S. R.",
+  email: "yashmurugan2006@gmail.com",
+  site: "https://github.com/Yash22022006-glitch",
 
   // GitHub stars button in the header
-  githubUsername: "your-github-username",
-  githubRepo: "your-repo-name",
+  githubUsername: "Yash22022006-glitch",
+  githubRepo: "3d-portfolio",
 
   social: {
-    twitter: "https://x.com/you",
-    linkedin: "https://linkedin.com/in/you",
-    instagram: "https://instagram.com/you",
-    facebook: "https://facebook.com/you",
-    github: "https://github.com/you",
+    twitter: "https://x.com/Yashmurugan",
+    linkedin: "https://www.linkedin.com/in/yashvanth-s-r-985835295/",
+    instagram: "https://www.instagram.com/yashvanth_s_r",
+    facebook: "https://www.facebook.com/yashvanth.s.r",
+    github: "https://github.com/Yash22022006-glitch",
   },
 };
 ```
@@ -183,7 +197,7 @@ These features activate automatically when the `NEXT_PUBLIC_WS_URL` environment 
 
 ## 🚀 Deployment
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Naresh-Khatri/3d-portfolio)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Yash22022006-glitch/3d-portfolio)
 
 This site is deployed on **Vercel**. To deploy your own:
 
