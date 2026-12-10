@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import Link from "next/link";
 import React from "react";
 import { Button } from "../ui/button";
-import { File, Github, Linkedin } from "lucide-react";
+import { File, FileText, Github, Linkedin } from "lucide-react";
 import {
   Tooltip,
   TooltipContent,
@@ -154,6 +154,15 @@ const HeroSection = () => {
                   >
                     <Button variant={"outline"}>
                       <SiX size={24} />
+                    </Button>
+                  </Link>
+                  <Link
+                    href="/Yashvanth_S_R_Resume.pdf"
+                    target="_blank"
+                    className="cursor-can-hover"
+                  >
+                    <Button variant={"outline"}>
+                      <FileText size={24} />
                     </Button>
                   </Link>
                 </div>
