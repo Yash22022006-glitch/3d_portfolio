@@ -1,9 +1,9 @@
 import ResumeView from "./resume-view";
 
 export const metadata = {
-  title: "Résumé | Naresh Khatri",
+  title: "Resume | Yashvanth S R",
   description:
-    "Résumé of Naresh Khatri — Senior Full-Stack Engineer. View online or download the PDF.",
+    "Resume of Yashvanth S R — AI Engineer & AI Software Developer. View online or download the PDF.",
 };
 
 export default function ResumePage() {

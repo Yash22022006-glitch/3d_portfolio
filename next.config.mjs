@@ -1,7 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  reactStrictMode: true,
-  cacheComponents: true,
+  reactStrictMode: false,
+  cacheComponents: false,
+  devIndicators: false,
   async headers() {
     return [
       {

@@ -38,7 +38,9 @@ const SkillsSection = () => {
         className={showGrid ? "static mb-14" : undefined}
       />
       <ul className={showGrid ? "mx-auto grid w-full max-w-5xl grid-cols-2 gap-3 px-4 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5" : "sr-only"}>
-        {Object.values(SKILLS).map((skill) => (
+        {Object.values(SKILLS)
+          .toSorted((a, b) => a.id - b.id)
+          .map((skill) => (
           <li
             key={skill.name}
             style={{ "--skill": skill.color } as CSSProperties}

@@ -10,13 +10,14 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 const ExperienceSection = () => {
   return (
     <SectionWrapper
+      id="experience"
       className="flex flex-col items-center justify-center min-h-[120vh] py-20"
     >
       <div className="w-full max-w-4xl px-4 md:px-8 mx-auto">
         <SectionHeader
           id="experience"
-          title="Experience"
-          desc="My professional journey."
+          title="My Journey"
+          desc="Projects, hackathons, and research that shaped my path."
           className="mb-12 md:mb-20 mt-0"
         />
 
@@ -125,9 +126,9 @@ const ExperienceCard = ({
                 >
                   {/* mono until card hover -> less noise across 10+ logos */}
                   <img
-                    src={skill.icon}
+                    src={skill.keyboardIcon ?? skill.icon}
                     alt=""
-                    className="w-3.5 h-3.5 object-contain grayscale opacity-60 transition duration-300 group-hover:grayscale-0 group-hover:opacity-100"
+                    className="w-3.5 h-3.5 object-contain"
                   />
                   {skill.label}
                 </Badge>

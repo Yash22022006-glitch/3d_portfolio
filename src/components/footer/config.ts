@@ -1,11 +1,11 @@
 const footer: { title: string; href: string }[] = [
   {
-    title: "Blog",
-    href: "/blogs",
+    title: "GitHub",
+    href: "https://github.com/Yash22022006-glitch",
   },
   {
-    title: "Newsletter",
-    href: "/news",
+    title: "LinkedIn",
+    href: "https://www.linkedin.com/in/yashvanth-s-r-985835295/",
   },
 ];
 

@@ -16,9 +16,9 @@ function Footer() {
       <p className="text-xs text-gray-500 dark:text-gray-400">
         ©{" "}
         <Suspense fallback={null}>
-          <CopyrightYear />
+          2027
         </Suspense>{" "}
-        {config.author}. All rights reserved.
+        All rights reserved.
       </p>
       <SocialMediaButtons />
       <nav className="flex gap-4 sm:gap-6 z-10">
