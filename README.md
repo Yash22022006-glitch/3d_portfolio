@@ -1,47 +1,251 @@
+# 🚀 Yashvanth S. R. — 3D Developer Portfolio
+
 <div align="center">
 
-# 🚀 Yashvanth S. R. — AI Engineer & Software Developer Portfolio
+**AI Engineer & Software Developer**
 
-**An interactive 3D developer portfolio.** Press keys on a 3D keyboard, watch other visitors' cursors fly by, and chat with whoever's online.
+Building intelligent systems, exploring emerging technologies, and transforming ideas into practical software solutions.
 
-### [✨ Live Demo →](https://github.com/Yash22022006-glitch)
+**Think. Build. Experiment. Improve.**
 
-[![GitHub stars](https://img.shields.io/github/stars/Yash22022006-glitch/3d-portfolio?style=flat&logo=github)](https://github.com/Yash22022006-glitch/3d-portfolio/stargazers)
-[![Forks](https://img.shields.io/github/forks/Yash22022006-glitch/3d-portfolio?style=flat&logo=github)](https://github.com/Yash22022006-glitch/3d-portfolio/network/members)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Yash22022006-glitch/3d-portfolio)
-
-<!-- swap for demo video: drag an .mp4 into the GitHub web editor, paste the user-attachments URL on its own line here -->
-![Portfolio Preview](https://github.com/Yash22022006-glitch/3d-portfolio/blob/main/public/assets/projects-screenshots/portfolio/landing.png?raw=true)
+[![GitHub](https://img.shields.io/badge/GitHub-Yash22022006--glitch-181717?style=flat&logo=github)](https://github.com/Yash22022006-glitch)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yashvanth%20S.%20R.-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/yashvanth-s-r-985835295/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail)](mailto:yashmurugan2006@gmail.com)
 
 </div>
 
-> **Free to use!** This portfolio is open source. If you use it, a credit/link back would be really appreciated 🙏
+---
 
-## ✨ Features
+## 👋 About Me
 
-- **Interactive 3D Keyboard** — Programmatically generated Chibi keyboard where each keycap represents a skill, revealing titles and descriptions on hover/press. Try colors, logos, and layouts in the [Chibi keycap customizer](https://chibi.nareshkhatri.dev/demo/keycaps).
-- **Live Multiplayer** — See other visitors' cursors in realtime, who's online, and chat with them ([details](#-realtime-features-optional))
-- **Buttery Animations** — GSAP + Framer Motion powered scroll, hover, and reveal animations
-- **Space Theme** — Floating particles on a dark canvas for a cosmic vibe
-- **Easter Eggs** — Open DevTools and follow the clues 🐱
-- **Light & Dark Mode** — Full theme support with cheeky disclaimer toasts
-- **Responsive** — Works across all screen sizes
-- **Contact Form** — Email delivery via Resend
-- **Analytics** _(optional)_ — Umami analytics integration
+Hi, I'm **Yashvanth S. R.**, an aspiring AI Engineer and Software Developer passionate about building intelligent systems and solving real-world problems through technology.
 
-## 🛠️ Tech Stack
+I'm currently pursuing a Bachelor of Engineering in Electronics and Communication Engineering at Sri Sairam Institute of Technology, Chennai.
+
+My interests include Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Generative AI, Agentic AI, and Full-Stack Development.
+
+I enjoy experimenting with emerging technologies, developing practical prototypes, participating in hackathons, and continuously improving my engineering skills.
+
+My goal is to build impactful technology through curiosity, creativity, and continuous learning.
+
+---
+
+## 🌌 About This Portfolio
+
+This portfolio is an interactive 3D experience built to showcase my technical journey, projects, skills, achievements, and experiments.
+
+Instead of presenting information through a conventional resume-style website, the portfolio uses an interactive 3D keyboard, animations, visual elements, and dedicated project sections to make exploring my work more engaging.
+
+It brings together my interests in software engineering, artificial intelligence, and interactive web development.
+
+## ✨ Portfolio Features
+
+- **Interactive 3D Keyboard** — A programmatically generated 3D keyboard where each key represents a technology or skill. Interact with the keycaps to explore technology information.
+- **Technology Visualization** — Custom technology logos and interactive keycaps representing my development skills.
+- **Project Showcase** — Dedicated project cards with descriptions, technologies, screenshots, and available source-code or live-demo links.
+- **Achievements & Recognition** — Highlights hackathon prizes and project recognitions.
+- **About Me** — An introduction to my background, interests, and engineering journey.
+- **Experience Timeline** — Displays my project-development milestones and technical work.
+- **Interactive Animations** — Smooth transitions, hover effects, and scroll-based animations.
+- **Space-Inspired Visuals** — A dark visual environment with floating particles and immersive elements.
+- **Responsive Design** — Adapted for desktop, tablet, and mobile screens.
+- **Blog Section** — A place to publish technical experiments, tutorials, project updates, and lessons learned.
+- **Contact Section** — Direct access to my email and professional profiles.
+- **Light & Dark Mode** — Theme support where available in the existing implementation.
+
+---
+
+## 🏆 Achievements & Recognition
+
+| Achievement | Project | Event | Date |
+|---|---|---|---|
+| 2nd Prize | WELFY CONNECT | Bharath University Hackathon | October 2025 |
+| 3rd Prize | M-TRAFFIC COP | Tamil Nadu Police Hackathon | January 2026 |
+| Selected for startup-level development discussions | URBANSEVA | Startup-level discussions | January 2026 |
+
+---
+
+## 💻 Featured Projects
+
+### 1. Autonomous Underwater Vehicle (AUV)
+
+**Category:** Artificial Intelligence / Deep Learning / Computer Vision
+
+Working on computer vision and deep learning models for underwater object detection and navigation.
+
+Project focus:
+- Underwater object detection.
+- Red and green gate-marker detection.
+- Gate position and orientation estimation.
+- Underwater navigation intelligence.
+- Model conversion and testing for hardware integration.
+
+Technologies: Python, Deep Learning, Computer Vision, OpenCV, YOLO, Google Colab, ONNX.
+
+### 2. CyberSentinel AI
+
+**Category:** Agentic AI / Cyber Intelligence
+
+An agentic AI concept focused on cyber patrolling and digital intelligence.
+
+Project focus:
+- Suspicious digital activity identification.
+- Website impersonation detection.
+- Digital intelligence workflows.
+- AI-assisted investigation.
+- Cyber intelligence analysis.
+
+Technologies: Python, Agentic AI, LLMs, RAG, OSINT.
+
+### 3. VyaparVoice
+
+**Category:** Voice AI / Product Development
+
+A multilingual voice-first business communication platform designed for small shopkeepers.
+
+Project focus:
+- Voice-first business communication.
+- Multilingual conversation translation.
+- Order information extraction.
+- Post-call summaries.
+- Business communication management.
+
+Technologies: React, JavaScript, Gemini API, Node.js, Firebase, Git.
+
+Live application: https://vyaparvoice-web-ym.onrender.com/
+
+GitHub: https://github.com/Yash22022006-glitch/VyaparVoice_Web
+
+### 4. AXION AI
+
+**Category:** AI Platform / Intelligent Applications
+
+An AI platform concept bringing together intelligent conversations, document knowledge, research, and AI-powered workflows.
+
+Project focus:
+- AI-assisted conversations.
+- Document intelligence.
+- Knowledge retrieval.
+- Research workflows.
+- Intelligent productivity tools.
+
+Refer to the project repository for the current implementation and supported capabilities.
+
+### 5. WELFY CONNECT
+
+**Category:** Emergency Response / Application Development
+
+A safety platform designed to connect users with nearby verified volunteers through location-based emergency assistance.
+
+Recognition: 2nd Prize — Bharath University Hackathon, October 2025.
+
+### 6. M-TRAFFIC COP
+
+**Category:** AI / Smart Traffic Monitoring
+
+An AI-based traffic monitoring and violation-detection project focused on helmet violations, signal jumping, and overspeeding.
+
+Recognition: 3rd Prize — Tamil Nadu Police Hackathon, January 2026.
+
+### 7. URBANSEVA
+
+**Category:** AI / Smart Governance
+
+A unified civic-services platform concept designed to simplify access to government services, bill payments, and complaint management.
+
+Recognition: Selected for startup-level development discussions.
+
+### 8. AGRIFLOW
+
+**Category:** IoT / Smart Agriculture
+
+A smart agriculture platform concept involving weather monitoring, irrigation automation, and AI-based crop recommendations.
+
+### 9. ECOTWIN
+
+**Category:** Environmental Monitoring
+
+A satellite-based environmental monitoring concept focused on air and water pollution detection, public reporting, and automated alerts to municipal authorities.
+
+### 10. WEBSCRATCH
+
+**Category:** Browser Extension / Automation
+
+A Chrome extension project focused on webpage summarization, automated form filling, and sharing summaries through messaging platforms.
+
+### 11. HACKATHON NOTES — MCP Server
+
+**Category:** AI Tools / Backend Development
+
+A structured information-management system for storing and managing project and hackathon information, with local database integration and CRUD operations.
+
+### 12. Smart Dustbin
+
+**Category:** IoT / Smart Waste Management
+
+A smart waste-management concept focused on monitoring dustbin status, detecting garbage overflow, and supporting more efficient collection workflows through connected technologies.
+
+---
+
+## 🛠️ Technologies & Tools
+
+These are technologies and tools included in my portfolio and technical learning journey.
+
+| Area | Technologies |
+|---|---|
+| Programming | Python, C, C++, JavaScript, SQL |
+| Frontend | HTML5, CSS3, React |
+| Backend | Node.js |
+| AI & Machine Learning | TensorFlow, PyTorch, Scikit-learn |
+| Computer Vision | OpenCV, YOLO |
+| Data Science | Pandas, NumPy |
+| Generative AI | LangChain, Hugging Face, Google Gemini, Ollama |
+| Cloud & Backend Services | Firebase |
+| Development Tools | Git |
+
+Other tools explored across projects include FastAPI, Next.js, Electron, SQLite, ONNX, ROS2 concepts, Google Colab, Roboflow, and Power BI.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering (B.E.) — Electronics and Communication Engineering**
+
+Sri Sairam Institute of Technology, Chennai
+
+- July 2023 – Present
+- Expected Graduation: 2027
+- Current CGPA: 7.82
+
+**Higher Secondary Certificate (HSC)**
+
+Vijayanta Model Higher Secondary School — State Board
+
+- Completed: March 2023
+- Percentage: 86.50%
+
+**Secondary School Leaving Certificate (SSLC)**
+
+Vijayantha Senior Secondary School — CBSE
+
+- Completed: August 2021
+- Percentage: 90%
+
+---
+
+## 🧰 Tech Stack Used to Build This Portfolio
+
+The following describes the website implementation, not my complete personal technology list.
 
 | Layer | Technologies |
 |---|---|
-| **Framework** | Next.js 16.2.2, React 19.2.4, TypeScript |
-| **Styling** | Tailwind CSS, Shadcn UI, Aceternity UI |
-| **Animation** | GSAP, Framer Motion |
-| **3D** | @chibi3d/runtime, Three.js, React Three Fiber |
-| **Email** | Resend |
-| **Misc** | Lenis (smooth scroll), Zod, next-themes |
+| Framework | Next.js 16, React 19, TypeScript |
+| Styling | Tailwind CSS, Shadcn UI, Aceternity UI |
+| Animation | GSAP, Framer Motion |
+| 3D Graphics | Three.js, React Three Fiber, Chibi 3D Runtime |
+| Email | Resend |
+| Utilities | Lenis, Zod, next-themes |
+| Development | Node.js, pnpm, Git |
 
 ---
 
@@ -49,175 +253,277 @@
 
 ### Prerequisites
 
-- Node.js 20.9+ for Next.js 16; use a current LTS release with pnpm 11
-- pnpm 11.20.0
+- Node.js 20.9 or newer.
+- pnpm 11.20.0, as specified by the project.
+- Git.
 
-### Installation
+### 1. Clone the repository
 
-1. **Clone the repository:**
+Replace the repository URL below with your own GitHub repository after publishing your customized portfolio.
 
-    ```bash
-    git clone https://github.com/Yash22022006-glitch/3d-portfolio.git
-    cd 3d-portfolio
-    ```
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd 3d-portfolio
+```
 
-2. **Install dependencies:**
+### 2. Install dependencies
 
-    ```bash
-    pnpm install
-    ```
+```bash
+pnpm install
+```
 
-3. **Set up environment variables:**
+### 3. Configure environment variables
 
-    Copy `.env.example` to `.env.local` and fill in the values:
+Copy the example environment file:
 
-    ```bash
-    cp .env.example .env.local
-    ```
+```bash
+cp .env.example .env.local
+```
 
-    | Variable | Required | Description |
-    |---|---|---|
-    | `RESEND_API_KEY` | Yes | API key from [Resend](https://resend.com) for the contact form |
-    | `NEXT_PUBLIC_WS_URL` | No | WebSocket server URL for realtime features (cursors, chat, presence) |
-    | `UMAMI_DOMAIN` | No | Umami analytics script URL |
-    | `UMAMI_SITE_ID` | No | Umami website ID |
+Configure the values required by the features you use.
 
-4. **Run the development server:**
+| Variable | Required | Description |
+|---|---|---|
+| `RESEND_API_KEY` | Yes, if using the contact form | API key for Resend email delivery |
+| `NEXT_PUBLIC_WS_URL` | No | WebSocket server URL for optional realtime features |
+| `UMAMI_DOMAIN` | No | Your own Umami analytics script URL |
+| `UMAMI_SITE_ID` | No | Your own Umami website ID |
 
-    ```bash
-    pnpm dev
-    ```
+Do not commit API keys, passwords, or private environment variables to GitHub.
 
-5. Open [http://localhost:3000](http://localhost:3000) and see the magic ✨
+### 4. Start the development server
+
+```bash
+pnpm dev
+```
+
+### 5. Open the website
+
+Visit:
+
+```text
+http://localhost:3000
+```
 
 ---
 
-## Code checks
+## 🧪 Code Checks
 
-Run these before opening a pull request:
+Before deploying or submitting changes, run:
 
 ```bash
 pnpm lint
 pnpm typecheck
 ```
 
-Next.js 16 no longer runs lint during builds. The ESLint CLI uses `eslint.config.mjs`. New React Compiler diagnostics for refs, immutability, effect state updates, and manual memoization report warnings while existing animation and realtime components are migrated. Hook ordering violations remain errors.
+Build the production version:
 
-Blog frontmatter requires a title, summary, and `publishedAt` date in `YYYY-MM-DD` format. Optional fields are `image`, `author`, and a list of `tags`. Invalid frontmatter raises a content error; unknown blog slugs return a 404.
+```bash
+pnpm build
+```
 
-Files under `public/assets` can be replaced at the same URL and cache for one hour before revalidation. Next.js content-hashed static assets retain immutable caching.
+The project uses the ESLint CLI configuration in `eslint.config.mjs`.
+
+Blog posts use frontmatter with:
+
+- `title`
+- `summary`
+- `publishedAt` in `YYYY-MM-DD` format
+
+Optional frontmatter fields include:
+
+- `image`
+- `author`
+- `tags`
 
 ---
 
-## 🎨 Make It Your Own
+## 🎨 Portfolio Customization
 
-All personal info is centralized in [`src/data/config.ts`](src/data/config.ts). Edit this single file to rebrand the portfolio:
+Personal information and portfolio content are organized into dedicated configuration and data files.
+
+### Main configuration
+
+File: `src/data/config.ts`
+
+This file contains personal profile information, metadata, email, website URL, and social links.
+
+Example:
 
 ```ts
 const config = {
   title: "Yashvanth S. R. | AI Engineer & Software Developer",
+
   description: {
-    long: "Yashvanth S. R., an aspiring AI Engineer and Software Developer. Building intelligent systems and practical software solutions through AI, machine learning, and creative engineering.",
-    short: "Discover the portfolio of Yashvanth S. R., an AI Engineer building intelligent systems through AI, ML, and creative engineering.",
+    long:
+      "Yashvanth S. R. is an aspiring AI Engineer and Software Developer interested in artificial intelligence, machine learning, computer vision, and software development.",
+
+    short:
+      "Building intelligent systems and practical software solutions through AI and engineering.",
   },
+
   keywords: [
     "Yashvanth S. R.",
-    "portfolio",
     "AI Engineer",
     "Software Developer",
+    "Artificial Intelligence",
     "Machine Learning",
     "Deep Learning",
     "Computer Vision",
     "Generative AI",
-    "Full Stack Developer",
-    "Python",
     "React",
-    "TensorFlow",
-    "PyTorch",
+    "Python",
   ],
-  author: "Yashvanth S. R.",
-  email: "yashmurugan2006@gmail.com",
-  site: "https://github.com/Yash22022006-glitch",
 
-  // GitHub stars button in the header
+  author: "Yashvanth S. R.",
+
+  email: "yashmurugan2006@gmail.com",
+
+  site: "YOUR_PRODUCTION_DOMAIN",
+
   githubUsername: "Yash22022006-glitch",
-  githubRepo: "3d-portfolio",
+
+  githubRepo: "YOUR_REPOSITORY_NAME",
 
   social: {
-    twitter: "https://x.com/Yashmurugan",
-    linkedin: "https://www.linkedin.com/in/yashvanth-s-r-985835295/",
-    instagram: "https://www.instagram.com/yashvanth_s_r",
-    facebook: "https://www.facebook.com/yashvanth.s.r",
-    github: "https://github.com/Yash22022006-glitch",
+    linkedin:
+      "https://www.linkedin.com/in/yashvanth-s-r-985835295/",
+
+    github:
+      "https://github.com/Yash22022006-glitch",
   },
 };
 ```
 
-Other files you'll want to customize:
+Use your actual deployed website URL for `site` after deployment. Do not leave the production URL as localhost.
 
-| File | What to change |
+### Other files to customize
+
+| File | Purpose |
 |---|---|
-| `src/data/projects.tsx` | Your projects, screenshots, descriptions, and tech stacks |
-| `src/data/constants.ts` | Skills list (name, description, icon) and work experience |
-| `public/assets/` | Your images, OG image, and project screenshots |
+| `src/data/config.ts` | Personal information, metadata, social links |
+| `src/data/projects.tsx` | Project names, descriptions, screenshots, links, technologies |
+| `src/data/constants.ts` | Skills, technology details, and experience |
+| `public/assets/` | Profile images, project screenshots, logos, and visual assets |
 
 ---
 
-## ⌨️ Customize the 3D keyboard
+## ⌨️ Interactive 3D Keyboard
 
-Try colors, logos, and layouts in the [Chibi keycap customizer](https://chibi.nareshkhatri.dev/demo/keycaps), then apply your choices to `SKILLS` in [`src/data/constants.ts`](src/data/constants.ts):
+The portfolio includes a 3D keyboard where each key represents one of my technologies.
 
-- `keyboardColor`: keycap color, such as `"#ff9408"`.
-- `keyboardIcon`: copy an SVG URL from [thesvg.org](https://thesvg.org) and paste it here. You can also use a local file under `public/assets/keyboard/logos/`.
-- `label` and `shortDescription`: text shown when interacting with a key.
-- `shortcut`: optional physical key code, such as `"KeyQ"`. Keep shortcuts unique; defaults follow QWERTY letter order.
+The keyboard can be customized through the skills configuration in:
 
-The demo accepts logo names too, but `keyboardIcon` needs an image URL or local asset path. Without keyboard overrides, keys use the skill's `color` and `icon`.
+```text
+src/data/constants.ts
+```
 
-Keys follow the order of `SKILLS`. To change the default six columns, pass a second argument to `createKeyboardScene` in [`keyboard-scene.tsx`](src/components/keyboard/keyboard-scene.tsx). Rows adjust automatically to the skill count.
+The skill configuration supports:
+
+- `keyboardColor` — Background colour of the keycap.
+- `keyboardIcon` — SVG URL or local SVG asset path.
+- `label` — Technology name displayed on interaction.
+- `shortDescription` — Short explanation of the technology.
+- `shortcut` — Optional keyboard shortcut.
+
+Local technology logos are stored under:
+
+```text
+public/assets/keyboard/logos/
+```
+
+The keyboard should remain functional across desktop and mobile screen sizes.
 
 ---
 
-## 🔌 Realtime Features (Optional)
+## 🖼️ Project Screenshots
 
-The portfolio supports optional realtime features powered by a **separate backend API**:
+Project screenshots are stored under:
 
-- 🖱️ **Live cursors** — See other visitors' cursors in realtime
-- 👥 **Online presence** — Shows who's currently on the site
-- 💬 **Chat** — Live chat between visitors
-- **Zombie Survival** with multiplayer and leaderboards on the live site.
+```text
+public/assets/projects-screenshots/
+```
 
-These features activate automatically when the `NEXT_PUBLIC_WS_URL` environment variable is set. Without it, the portfolio works perfectly fine as a static site — no realtime features, no backend dependency.
+Each project can have its own directory containing:
 
-> [!NOTE]
-> The backend API is **not open source**. This is intentional! Too many people have cloned the portfolio and claimed they built it from scratch. The realtime server stays private to keep the live experience unique and make it stand out.
+- Landing-page screenshot.
+- Dashboard screenshot.
+- Feature screenshots.
+- Application interface images.
 
+Use actual project screenshots wherever possible rather than generated placeholder artwork.
+
+---
+
+## 🔌 Optional Realtime Features
+
+The original portfolio architecture supports optional realtime functionality through a separate backend service.
+
+Depending on the configured backend, these capabilities can include:
+
+- Live visitor cursors.
+- Online presence.
+- Visitor chat.
+
+These features should only be enabled when a backend service is configured through `NEXT_PUBLIC_WS_URL`.
+
+Without the realtime backend, the portfolio can continue to operate without those optional features.
 
 ---
 
 ## 🚀 Deployment
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Yash22022006-glitch/3d-portfolio)
+The portfolio can be deployed using Vercel or another compatible Next.js hosting provider.
 
-This site is deployed on **Vercel**. To deploy your own:
+General deployment workflow:
 
-1. Push your code to a GitHub repository
-2. Connect the repository to [Vercel](https://vercel.com)
-3. Add your environment variables in the Vercel dashboard
-4. Vercel handles the rest — automatic deployments on every push
+1. Push the customized portfolio repository to GitHub.
+2. Connect your repository to Vercel.
+3. Configure production environment variables.
+4. Set the correct production domain in the site configuration.
+5. Deploy the project.
+6. Verify the contact form, project links, screenshots, and responsive layouts.
 
----
-
-## 🤝 Contributing
-
-If you'd like to contribute or suggest improvements, feel free to open an issue or submit a pull request. All contributions are welcome!
+Make sure analytics and email services use your own accounts and credentials.
 
 ---
 
-## 📄 License
+## 🤝 Credits & Open Source
 
-This project is open source and available under the [MIT License](LICENSE).
+This portfolio is a customized adaptation of an open-source 3D portfolio project.
 
-If you use this portfolio, a credit or link back to the [original repo](https://github.com/Naresh-Khatri/3d-portfolio) would be much appreciated ❤️
+Original repository:
 
-Note on analytics: a deployed copy reports its own hostname once per browser (nothing else — no visitor, page, or referrer data) so I can see where the template gets used.
+https://github.com/Naresh-Khatri/3d-portfolio
+
+The original project provided the foundation for the interactive portfolio experience.
+
+The personal content, project information, technology configuration, and visual assets have been adapted to represent my own technical journey.
+
+Please refer to the original repository and its license for the applicable attribution and reuse terms.
+
+---
+
+## 📬 Connect With Me
+
+I'm interested in artificial intelligence, software engineering, emerging technologies, and building meaningful products.
+
+If you have an interesting project, collaboration opportunity, or technical idea, feel free to reach out.
+
+**Yashvanth S. R.**
+
+- GitHub: https://github.com/Yash22022006-glitch
+- LinkedIn: https://www.linkedin.com/in/yashvanth-s-r-985835295/
+- Email: yashmurugan2006@gmail.com
+
+---
+
+<div align="center">
+
+**Think. Build. Experiment. Improve.**
+
+Made with curiosity and a passion for technology.
+
+© 2026 Yashvanth S. R. All rights reserved.
+
+</div>
