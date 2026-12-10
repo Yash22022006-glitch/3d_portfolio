@@ -1,4 +1,4 @@
-# 🚀 Yashvanth S. R. — 3D Developer Portfolio
+# Yashvanth S. R. - 3D Developer Portfolio
 
 <div align="center">
 
@@ -111,10 +111,6 @@ Project focus:
 - Business communication management.
 
 Technologies: React, JavaScript, Gemini API, Node.js, Firebase, Git.
-
-Live application: https://vyaparvoice-web-ym.onrender.com/
-
-GitHub: https://github.com/Yash22022006-glitch/VyaparVoice_Web
 
 ### 4. AXION AI
 
@@ -510,7 +506,7 @@ I'm interested in artificial intelligence, software engineering, emerging techno
 
 If you have an interesting project, collaboration opportunity, or technical idea, feel free to reach out.
 
-**Yashvanth S. R.**
+**Yashvanth S R**
 
 - GitHub: https://github.com/Yash22022006-glitch
 - LinkedIn: https://www.linkedin.com/in/yashvanth-s-r-985835295/
