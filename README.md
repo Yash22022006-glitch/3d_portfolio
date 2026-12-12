@@ -281,6 +281,7 @@ Configure the values required by the features you use.
 | Variable | Required | Description |
 |---|---|---|
 | `RESEND_API_KEY` | Yes, if using the contact form | API key for Resend email delivery |
+| `NEXT_PUBLIC_SITE_URL` | Yes in production | Public Vercel or custom domain, including `https://` |
 | `NEXT_PUBLIC_WS_URL` | No | WebSocket server URL for optional realtime features |
 | `UMAMI_DOMAIN` | No | Your own Umami analytics script URL |
 | `UMAMI_SITE_ID` | No | Your own Umami website ID |
@@ -469,18 +470,26 @@ Without the realtime backend, the portfolio can continue to operate without thos
 
 ## 🚀 Deployment
 
-The portfolio can be deployed using Vercel or another compatible Next.js hosting provider.
+### Vercel frontend
 
-General deployment workflow:
+The Next.js application, including `/api/send` and `/api/collect`, is ready for Vercel.
 
-1. Push the customized portfolio repository to GitHub.
-2. Connect your repository to Vercel.
-3. Configure production environment variables.
-4. Set the correct production domain in the site configuration.
-5. Deploy the project.
-6. Verify the contact form, project links, screenshots, and responsive layouts.
+1. Push `3d-portfolio` to GitHub.
+2. Import the repository in Vercel.
+3. Set the project root directory to `3d-portfolio`.
+4. Use the Node.js version declared in `package.json` (20.9 or newer).
+5. Add the production environment variables listed in `.env.example`.
+6. Deploy the project.
+7. Set `config.site` in `src/data/config.ts` to the final Vercel domain.
+8. Redeploy after changing `config.site`, then verify SEO, the contact form, project links, and mobile layouts.
 
-Make sure analytics and email services use your own accounts and credentials.
+For the contact form, set `RESEND_API_KEY` in Vercel. Resend's `onboarding@resend.dev` sender is intended for testing; a verified domain is required for production sender addresses.
+
+### Render backend
+
+This repository does not contain a separate backend process or Socket.IO server. `/api/send` and `/api/collect` should stay on Vercel as Next.js server routes.
+
+Create a separate backend repository or service only when you have a backend entry point to deploy. If you add a Socket.IO backend for realtime cursors/chat, set `NEXT_PUBLIC_WS_URL` in Vercel to its public Render HTTPS/WSS URL and configure the backend to allow the Vercel domain with CORS.
 
 ---
 

@@ -3,6 +3,9 @@ const nextConfig = {
   reactStrictMode: false,
   cacheComponents: false,
   devIndicators: false,
+  turbopack: {
+    root: process.cwd(),
+  },
   async headers() {
     return [
       {

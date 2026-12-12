@@ -23,10 +23,10 @@ const config = {
   author: "Yashvanth S R",
   tagline: "AI Engineer & AI Software Developer",
   email: "yashmurugan2006@gmail.com",
-  site: "https://github.com/Yash22022006-glitch",
+  site: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
 
   githubUsername: "Yash22022006-glitch",
-  githubRepo: "3d-portfolio",
+  githubRepo: "3d_portfolio",
 
   get ogImg() {
     return this.site + "/assets/seo/og-image.png";
