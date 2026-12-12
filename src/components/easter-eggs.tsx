@@ -1,8 +1,6 @@
 "use client";
 import { useDevToolsOpen } from "@/hooks/use-devtools-open";
-import React, { useEffect, useState } from "react";
-import NyanCat from "./nyan-cat";
-import { AnimatePresence } from "motion/react";
+import React, { useEffect } from "react";
 
 const EasterEggs = () => {
   const { isDevToolsOpen } = useDevToolsOpen();
@@ -43,14 +41,6 @@ const EasterEggs = () => {
               "color: #FF4500; font-size: 18px; font-weight: bold; background-color: black; padding: 10px; border-radius: 10px; margin-top:10px"
             );
 
-            const timer = setTimeout(() => {
-              console.log(
-                "%cPssttt! 🤫\n\n" +
-                  "Do you like cats?? 😺 If yes, then press 'n' on viewport and see what happens! 🐱✨",
-                "color: #FF69B4; font-size: 16px; font-weight: bold; background-color: black; padding: 10px; border-radius: 10px;"
-              );
-              clearTimeout(timer);
-            }, 7000);
             return "";
           },
         });
@@ -58,11 +48,7 @@ const EasterEggs = () => {
     }
   }, [isDevToolsOpen]);
 
-  return (
-    <>
-      <NyanCat />
-    </>
-  );
+  return null;
 };
 
 export default EasterEggs;
