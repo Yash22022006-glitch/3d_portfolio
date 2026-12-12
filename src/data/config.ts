@@ -23,7 +23,7 @@ const config = {
   author: "Yashvanth S R",
   tagline: "AI Engineer & AI Software Developer",
   email: "yashmurugan2006@gmail.com",
-  site: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  site: process.env.NEXT_PUBLIC_SITE_URL || "https://3d-portfolio.vercel.app",
 
   githubUsername: "Yash22022006-glitch",
   githubRepo: "3d_portfolio",

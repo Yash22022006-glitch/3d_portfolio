@@ -108,6 +108,7 @@ const INITIAL_STATE: SocketContextType = {
 export const SocketContext = createContext<SocketContextType>(INITIAL_STATE);
 
 const SESSION_ID_KEY = "portfolio-site-session-id";
+const WS_URL = process.env.NEXT_PUBLIC_WS_URL || "https://threed-portfolio-realtime.onrender.com";
 
 const SocketContextProvider = ({ children }: { children: ReactNode }) => {
   const [socket, setSocket] = useState<Socket | null>(null);
@@ -204,8 +205,7 @@ const SocketContextProvider = ({ children }: { children: ReactNode }) => {
 
   // SETUP SOCKET.IO
   useEffect(() => {
-    if (!process.env.NEXT_PUBLIC_WS_URL) return;
-    const newSocket = io(process.env.NEXT_PUBLIC_WS_URL!, {
+    const newSocket = io(WS_URL, {
       // Prefer WebSocket; fall back to polling if the network blocks it.
       transports: ["websocket", "polling"],
       tryAllTransports: true,
