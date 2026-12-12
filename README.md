@@ -487,9 +487,19 @@ For the contact form, set `RESEND_API_KEY` in Vercel. Resend's `onboarding@resen
 
 ### Render backend
 
-This repository does not contain a separate backend process or Socket.IO server. `/api/send` and `/api/collect` should stay on Vercel as Next.js server routes.
+This repository includes a Socket.IO realtime backend in `backend/`.
 
-Create a separate backend repository or service only when you have a backend entry point to deploy. If you add a Socket.IO backend for realtime cursors/chat, set `NEXT_PUBLIC_WS_URL` in Vercel to its public Render HTTPS/WSS URL and configure the backend to allow the Vercel domain with CORS.
+In Render:
+
+1. Create a new Blueprint or Web Service from this GitHub repository.
+2. Use `backend` as the root directory.
+3. Set the build command to `npm install`.
+4. Set the start command to `npm start`.
+5. Set `FRONTEND_URL` to the exact Vercel domain, for example `https://your-project.vercel.app`.
+6. Optionally set `ADMIN_PASSWORD`.
+7. Deploy and copy the generated `https://...onrender.com` URL.
+
+Set `NEXT_PUBLIC_WS_URL` to the Render URL in Vercel and redeploy. `/api/send` and `/api/collect` remain on Vercel.
 
 ---
 
